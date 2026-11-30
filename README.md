@@ -2,7 +2,8 @@
 
 Công cụ nội bộ cho CS Handreamy: nhập một đơn hàng, công cụ trả về **luồng ưu tiên đỏ / vàng / xanh** và **2–3 phương án xử lý A · B · C** kèm phân tích cost–benefit.
 
-- Bản chạy chính (lưu lịch sử + nhận xét trên Claude): https://claude.ai/artifact/4QEy7SPVDuVgukzCF2QA4B
+- **Web trên GitHub Pages:** https://anhhoang546.github.io/handreamy-delay-tool/
+- Bản trên Claude (lưu lịch sử + nhận xét dùng chung, Claude đọc để cải thiện): https://claude.ai/artifact/4QEy7SPVDuVgukzCF2QA4B
 - Repo này giữ mã nguồn và lịch sử các phiên bản. Mỗi lần Claude rà soát nhận xét và cập nhật web (3 ngày một lần), bản mới được commit lên đây.
 
 ## Cách dùng
